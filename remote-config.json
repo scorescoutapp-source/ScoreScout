@@ -1,0 +1,43 @@
+{
+  "version": 2,
+  "weights": { "title": 0.55, "artist": 0.35, "exactBonus": 0.1 },
+  "thresholds": { "primaryTitle": 0.6, "relatedArtist": 0.55 },
+  "maxTabResults": 5,
+  "linkouts": [
+    {
+      "id": "ultimate-guitar",
+      "label": "Ultimate Guitar (tabs & chords)",
+      "instrument": "guitar",
+      "kind": "search",
+      "urlTemplate": "https://www.ultimate-guitar.com/search.php?search_type=title&value={q}"
+    },
+    {
+      "id": "musescore",
+      "label": "Musescore (community sheet music)",
+      "instrument": "piano",
+      "kind": "search",
+      "urlTemplate": "https://musescore.com/sheetmusic?text={q}"
+    },
+    {
+      "id": "musicnotes",
+      "label": "Musicnotes (official sheet music)",
+      "instrument": "piano",
+      "kind": "search",
+      "urlTemplate": "https://www.musicnotes.com/search/go?w={q}"
+    },
+    {
+      "id": "sheetmusicplus",
+      "label": "Sheet Music Plus (official scores)",
+      "instrument": "any",
+      "kind": "search",
+      "urlTemplate": "https://www.sheetmusicplus.com/en-US/search?Ntt={q}"
+    },
+    {
+      "id": "youtube",
+      "label": "YouTube (lessons & tutorials)",
+      "instrument": "any",
+      "kind": "search",
+      "urlTemplate": "https://www.youtube.com/results?search_query={q}+tutorial+lesson"
+    }
+  ]
+}

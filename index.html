@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ScoreScout — Tabs & Sheet Music for Spotify</title>
+<style>
+  :root { --green: #1db954; --bg: #121212; --card: #181818; --muted: #b3b3b3; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--bg); color: #fff; font-family: system-ui, -apple-system, sans-serif; line-height: 1.6; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 24px; }
+  h1 { font-size: 2.2rem; letter-spacing: -0.5px; }
+  h1 .note { color: var(--green); }
+  .tag { color: var(--muted); font-size: 1.15rem; margin: 12px 0 28px; }
+  .cta { display: inline-block; background: var(--green); color: #000; font-weight: 700;
+         padding: 12px 28px; border-radius: 24px; text-decoration: none; }
+  .cta:hover { filter: brightness(1.1); }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 40px 0; }
+  .card { background: var(--card); border: 1px solid #2a2a2a; border-radius: 12px; padding: 18px; }
+  .card h3 { font-size: 0.95rem; color: var(--green); margin-bottom: 6px; }
+  .card p { font-size: 0.9rem; color: var(--muted); }
+  footer { margin-top: 48px; color: var(--muted); font-size: 0.85rem; border-top: 1px solid #2a2a2a; padding-top: 20px; }
+  footer a { color: var(--green); }
+  @media (max-width: 560px) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1><span class="note">♪</span> ScoreScout</h1>
+  <p class="tag">Hear it on Spotify. Play it in seconds. Tabs, chords &amp; sheet music for the song you're listening to — one click away.</p>
+  <a class="cta" href="#">Add to Chrome — Free</a>
+  <div class="grid">
+    <div class="card"><h3>🎸 Playable tabs</h3><p>Ranked Songsterr matches for the exact song playing, with instrument and difficulty info.</p></div>
+    <div class="card"><h3>🎹 Every instrument</h3><p>Filter results by guitar, bass, drums, piano and more. Sheet music links for pianists too.</p></div>
+    <div class="card"><h3>⭐ Your library</h3><p>Star scores to save them. Full lookup history. All stored locally in your browser.</p></div>
+    <div class="card"><h3>🔒 Private by design</h3><p>No account. No tracking. No data collection. Your listening stays yours.</p></div>
+  </div>
+  <footer>
+    <p>Some retailer links are affiliate links — purchases may earn us a commission at no cost to you.</p>
+    <p><a href="privacy-policy.html">Privacy Policy</a> · Contact: scorescout.app@gmail.com</p>
+  </footer>
+</div>
+</body>
+</html>
